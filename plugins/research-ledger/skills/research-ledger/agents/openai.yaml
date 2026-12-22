@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Research Ledger"
+  short_description: "Find, fetch and cite open data on who does UK research and who funds it"
+  default_prompt: "Use The Research Ledger skill to find the figures and sources for:"

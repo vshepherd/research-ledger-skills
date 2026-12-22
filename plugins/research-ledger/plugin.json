@@ -1,0 +1,47 @@
+{
+    "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+    "name": "research-ledger",
+    "description": "Find, fetch and cite open data from The Research Ledger on who does UK research and who funds it: autism research, animal research and non-animal methods, and nutrition. Every figure is credited to its original producer. No API key.",
+    "author": {
+        "name": "Vicki Shepherd",
+        "email": "editor@theresearchledger.com",
+        "url": "https://theresearchledger.com"
+    },
+    "homepage": "https://theresearchledger.com",
+    "repository": "https://github.com/vshepherd/research-ledger-skills",
+    "license": "CC-BY-4.0",
+    "keywords": [
+        "research-ledger",
+        "open-data",
+        "research-funding",
+        "research-transparency",
+        "autism-research",
+        "autistic-led-research",
+        "animal-research",
+        "non-animal-methods",
+        "nutrition",
+        "uk"
+    ],
+    "extensions": {
+        "com.openai": {
+            "interface": {
+                "displayName": "The Research Ledger",
+                "shortDescription": "Open data on who does research and who funds it",
+                "developerName": "The Research Ledger",
+                "category": "Education & Research",
+                "capabilities": [
+                    "Read"
+                ],
+                "websiteURL": "https://theresearchledger.com",
+                "defaultPrompt": [
+                    "Who funds animal research in the UK, according to The Research Ledger?",
+                    "How much UK autism research is autistic-led? Use The Research Ledger.",
+                    "Who sits on SACN, the committee that advises on UK diet? Use The Research Ledger."
+                ],
+                "longDescription": "Ask who does UK research and who funds it, and get answers grounded in The Research Ledger's published data: each figure comes with the organisation that produced it and a link to the page where you can check it.\n\nThe Research Ledger currently covers autism research in the UK, animal research and non-animal methods, and UK nutrition. It is independently funded and reports figures rather than arguing a case.\n\nIt only uses what The Research Ledger has published, from public pages on theresearchledger.com. No account needed. Figures from other organisations keep their own licences; the plugin credits them.",
+                "supportURL": "https://github.com/vshepherd/research-ledger-skills/issues",
+                "termsOfServiceURL": "https://github.com/vshepherd/research-ledger-skills/blob/main/LICENSE"
+            }
+        }
+    }
+}

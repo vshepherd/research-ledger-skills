@@ -1,0 +1,22 @@
+{
+    "name": "research-ledger-skills",
+    "metadata": {
+        "description": "Find, fetch and cite open data from The Research Ledger on who does UK research and who funds it: autism research, animal research and non-animal methods, and nutrition. Every figure is credited to its original producer. No API key."
+    },
+    "owner": {
+        "name": "Vicki Shepherd",
+        "email": "editor@theresearchledger.com"
+    },
+    "plugins": [
+        {
+            "name": "research-ledger",
+            "description": "Find, fetch and cite open data from The Research Ledger on who does UK research and who funds it: autism research, animal research and non-animal methods, and nutrition. Every figure is credited to its original producer. No API key.",
+            "source": "./plugins/research-ledger",
+            "license": "CC-BY-4.0",
+            "skills": [
+                "./skills/research-ledger"
+            ],
+            "displayName": "The Research Ledger"
+        }
+    ]
+}

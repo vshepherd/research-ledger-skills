@@ -1,0 +1,20 @@
+{
+    "name": "research-ledger-skills",
+    "interface": {
+        "displayName": "The Research Ledger"
+    },
+    "plugins": [
+        {
+            "name": "research-ledger",
+            "source": {
+                "source": "local",
+                "path": "./plugins/research-ledger"
+            },
+            "policy": {
+                "installation": "AVAILABLE",
+                "authentication": "ON_INSTALL"
+            },
+            "category": "Education & Research"
+        }
+    ]
+}
